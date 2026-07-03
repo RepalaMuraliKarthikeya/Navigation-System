@@ -1,0 +1,30 @@
+# ==============================================================================
+# Enterprise Voice Intelligence Platform - Docker Compose Configuration
+# ==============================================================================
+
+version: '3.8'
+
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: voice_backend
+    ports:
+      - "8000:8000"
+    env_file:
+      - .env
+    volumes:
+      - ./backend/data:/app/backend/data
+    restart: always
+
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: voice_frontend
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    restart: always

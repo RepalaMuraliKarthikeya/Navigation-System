@@ -1,0 +1,21 @@
+{
+  "cities": [
+    "Hyderabad",
+    "Secunderabad",
+    "Miyapur",
+    "Kukatpally",
+    "Madhapur",
+    "Gachibowli",
+    "Banjara Hills"
+  ],
+  "connections": [
+    {"from": "Hyderabad", "to": "Secunderabad", "distance": 10.0, "speed_limit": 40.0},
+    {"from": "Secunderabad", "to": "Miyapur", "distance": 5.0, "speed_limit": 30.0},
+    {"from": "Miyapur", "to": "Kukatpally", "distance": 6.0, "speed_limit": 50.0},
+    {"from": "Kukatpally", "to": "Madhapur", "distance": 8.0, "speed_limit": 40.0},
+    {"from": "Madhapur", "to": "Gachibowli", "distance": 7.0, "speed_limit": 60.0},
+    {"from": "Gachibowli", "to": "Banjara Hills", "distance": 12.0, "speed_limit": 50.0},
+    {"from": "Banjara Hills", "to": "Hyderabad", "distance": 6.0, "speed_limit": 45.0},
+    {"from": "Madhapur", "to": "Hyderabad", "distance": 15.0, "speed_limit": 50.0}
+  ]
+}
